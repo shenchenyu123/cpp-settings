@@ -1,6 +1,11 @@
 # macOS C/C++ 开发环境配置
 
+[![Release](https://img.shields.io/github/v/release/shenchenyu123/cpp-settings)](https://github.com/shenchenyu123/cpp-settings/releases)
+[![License](https://img.shields.io/github/license/shenchenyu123/cpp-settings)](LICENSE)
+
 在 VS Code 里写 C 和 C++，按 `F5` 就能编译运行。适用于 macOS 搭配 Apple clang。
+
+当前版本 **v1.0.0**，更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 解决什么问题
 
